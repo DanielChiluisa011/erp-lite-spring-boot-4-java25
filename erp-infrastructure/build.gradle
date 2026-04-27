@@ -1,0 +1,11 @@
+// erp-infrastructure: implementaciones de repositorios, adaptadores externos (JPA, mensajería, etc.)
+// Depende de erp-application y erp-domain.
+dependencies {
+    implementation project(':erp-common')
+    implementation project(':erp-domain')
+    implementation project(':erp-application')
+
+    // Agrega aquí adaptadores de infraestructura, por ejemplo:
+    // implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    // runtimeOnly 'com.h2database:h2'
+}

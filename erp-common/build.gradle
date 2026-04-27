@@ -1,0 +1,7 @@
+// erp-common: utilidades transversales, constantes, excepciones genéricas
+// Sin dependencias internas. Puede ser usado por todos los demás módulos.
+
+dependencies {
+    // Agrega aquí dependencias propias de common, por ejemplo:
+    // implementation 'org.apache.commons:commons-lang3'
+}
