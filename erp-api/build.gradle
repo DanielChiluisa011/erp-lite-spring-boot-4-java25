@@ -1,0 +1,16 @@
+// erp-api: capa de entrada HTTP (controllers REST, request/response models, configuración Spring Boot)
+
+plugins {
+    id 'java'
+    id 'org.springframework.boot'
+}
+
+dependencies {
+    implementation project(':erp-common')
+    implementation project(':erp-domain')
+    implementation project(':erp-application')
+    implementation project(':erp-infrastructure')
+
+    // Spring Web — exclusivo de este módulo
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+}

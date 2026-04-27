@@ -1,0 +1,6 @@
+// erp-domain: entidades, value objects, interfaces de repositorio, lógica de dominio pura
+// Depende de erp-common.
+
+dependencies {
+    implementation project(':erp-common')
+}
